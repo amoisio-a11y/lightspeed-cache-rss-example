@@ -7,14 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fi</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:09:28 +0000</lastBuildDate>
-    <item>
-      <title>Lukuvuoden 2026-2027 alkuun liittyvää informaatiota</title>
-      <link>https://www.konservatorio.fi/uutiset/lukuvuoden-2026-2027-alkuun-liittyvaa-informaatiota/</link>
-      <description>To read the following in English, click here.  Uusille oppilaille  Valmentava opetus ja puhallinstartti Opettajat sopivat oppituntien ajankohdista valmennusoppilaiden ja puhallinstartin oppilaiden huoltajien kanssa 13.-14.8. Opetuksesta sovitaan joko puhelimitse…</description>
-      <guid isPermaLink="false">https://www.konservatorio.fi/uutiset/lukuvuoden-2026-2027-alkuun-liittyvaa-informaatiota/</guid>
-      <pubDate>Wed, 17 Jun 2026 08:00:00 +0300</pubDate>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 02:40:24 +0000</lastBuildDate>
     <item>
       <title>Pia Kärjes-Peltola aloittaa Helsingin Konservatorion vt rehtori-toimitusjohtajana</title>
       <link>https://www.konservatorio.fi/uutiset/pia-karjes-peltola-aloittaa-helsingin-konservatorion-vt-rehtori-toimitusjohtajana/</link>
@@ -77,6 +70,13 @@
       <description>Marraskuu on mainiota aikaa tulla konserttiin, ja meiltähän niitä löytyy! Liediä, viuluja, pianistien konsertteja, eikä instrumenttivalikoima tähän lopu! Viulut soivat saleissamme maanantaina 9.11. klo…</description>
       <guid isPermaLink="false">https://www.konservatorio.fi/uutiset/viela-on-syksya-jaljella-samoin-syyskonsertteja/</guid>
       <pubDate>Mon, 09 Nov 2026 08:00:00 +0200</pubDate>
+    </item>
+    <item>
+      <title>Joulu tulee, tule sinä konserttiin!</title>
+      <link>https://www.konservatorio.fi/uutiset/joulu-tulee-tule-sina-konserttiin/</link>
+      <description>Joulu on jo lähellä, mutta sitä ennen ehtii vielä joulukonserttiin tai pariin! Muutamia joulukonsertteja on jo pidetty, mutta niitä on vielä jäljellä! Joululauluja ja -viuluja…</description>
+      <guid isPermaLink="false">https://www.konservatorio.fi/uutiset/joulu-tulee-tule-sina-konserttiin/</guid>
+      <pubDate>Mon, 07 Dec 2026 08:00:00 +0200</pubDate>
     </item>
   </channel>
 </rss>
